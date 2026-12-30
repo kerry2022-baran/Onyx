@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+  namespace 'my.onyx'
+  compileSdk 34
+  defaultConfig { applicationId 'my.onyx'; minSdk 26; targetSdk 34; versionCode 3; versionName '0.3' }
+  signingConfigs { debug { storeFile file('onyx.p12'); storePassword 'onyxonyx'; keyAlias 'onyx'; keyPassword 'onyxonyx'; storeType 'pkcs12' } }
+}
